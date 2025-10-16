@@ -1,0 +1,5 @@
+venv/
+generate_logs.txt
+generated_logs.txt
+log_generator_errors.log
+Scraped_data.json
